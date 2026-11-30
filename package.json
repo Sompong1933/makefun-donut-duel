@@ -1,1 +1,1 @@
-{"description":"Donut Duel: a 1 kg high-protein flour donut recipe writer for the make.fun bounty","license":"MIT","main":"main.ts","name":"makefun-donut-duel","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
+{"description":"Donut Duel: a 1 kg high-protein flour donut recipe generator for the make.fun bounty","license":"MIT","main":"main.ts","name":"makefun-donut-duel","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
