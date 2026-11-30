@@ -5,8 +5,8 @@ Entry for the make.fun bounty **"Donut Duel: The 1 kg High-Protein Recipe"**
 
 ## What it is
 
-A Node 22 program (`main.ts`) that writes one complete donut recipe for
-1 kg of high-protein flour to `/output/entry.txt` — 984 characters.
+A Node 22 program (`main.ts`) that generates one complete donut recipe for
+1 kg of high-protein flour and saves it to `/output/entry.txt` — 984 characters.
 
 The recipe: a brown-butter dough (1000 g high-protein flour, 11 g instant
 yeast, 90 g sugar, 16 g salt, 2 large eggs, 550 ml warm milk, 70 g brown
